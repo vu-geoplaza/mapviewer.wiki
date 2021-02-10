@@ -76,13 +76,16 @@ You can open the json in a text editor to view or change it:
 }
 ```
 ## Using the config file
-Now upload the file to the server using sftp to the path `/content/data/mapconfig`
+Give the file a sensible name and upload it to the server using sftp to the path `/content/data/mapconfig`
 
 To show the map use the url parameter `datafile=/datasets/mapconfig/<your config file>`: 
-e.g. https://geoplaza.vu.nl/viewer/index.html?datafile=/datasets/mapconfig/curacao_data.json
-
+e.g. https://geoplaza.vu.nl/viewer/?datafile=/datasets/mapconfig/curacao_data.json
+(basically this is the url to the file: https://geoplaza.vu.nl/datasets/mapconfig/curacao_data.json, but you can leave out the hostname and protocol because it is on the same server)
 
 ## Show viewer on a Wordpress page/post
+To embed the map view on the Geoplaza website you can use a shortcode in the page or post:
+`[gpzmap datafile="curacao_data.json"]`
+The path is not needed.
 
 ## Quick view a url
 
