@@ -84,7 +84,9 @@ e.g. https://geoplaza.vu.nl/viewer/?datafile=/datasets/mapconfig/curacao_data.js
 
 ## Show viewer on a Wordpress page/post
 To embed the map view on the Geoplaza website you can use a shortcode in the page or post:
-`[gpzmap datafile="curacao_data.json"]`
+```
+[gpzmap datafile="curacao_data.json"]
+```
 The path is not needed.
 
 ## Quick view a webservice
