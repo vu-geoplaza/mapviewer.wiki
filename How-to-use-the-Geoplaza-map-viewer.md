@@ -14,7 +14,7 @@ Click OK
 
 The viewer will now analyze the available layers in the service and add them.
 
-The layers should show up in the layer switcher on the left. (if you can't see the layers on the map change the order, this is a bug see [#43](https://github.com/vu-geoplaza/mapviewer/issues/43)
+The layers should show up in the layer switcher on the left. (if you can't see the layers on the map change the order, this is a bug see [#43](https://github.com/vu-geoplaza/mapviewer/issues/43))
 
 Note: at the moment you do not see error messages when adding the layers fails. Look in the console of the web developer tools of your browser. Well-defined services like those on PDOK or our own geoserver should work, but some servers will give an incorrect getCapabilities response.
 
