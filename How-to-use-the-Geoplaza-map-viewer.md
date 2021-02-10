@@ -75,9 +75,12 @@ You can open the json in a text editor to view or change it:
   ]
 }
 ```
-
-
 ## Using the config file
+Now upload the file to the server using sftp to the path `/content/data/mapconfig`
+
+To show the map use the url parameter `datafile=/datasets/mapconfig/<your config file>`: 
+e.g. https://geoplaza.vu.nl/viewer/index.html?datafile=/datasets/mapconfig/curacao_data.json
+
 
 ## Show viewer on a Wordpress page/post
 
