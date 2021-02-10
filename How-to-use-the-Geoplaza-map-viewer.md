@@ -1,5 +1,5 @@
-# Creating a new map
-Open the viewer with no config file:
+# Creating a new map view
+Open the viewer with an empty config file:
 https://geoplaza.vu.nl/projects/viewer/?datafile=
 
 ## Add services
@@ -90,8 +90,8 @@ The path is not needed.
 ## Quick view a webservice
 To quickly preview a supported geo web service use `https://geoplaza.vu.nl/projects/viewer/?url=<service url>`
 
-e.g. https://geoplaza.vu.nl/projects/viewer/?url=https://geodata.nationaalgeoregister.nl/bestuurlijkegrenzen/wms?
+e.g. [https://geoplaza.vu.nl/projects/viewer/?url=https://geodata.nationaalgeoregister.nl/bestuurlijkegrenzen/wms?](https://geoplaza.vu.nl/projects/viewer/?url=https://geodata.nationaalgeoregister.nl/bestuurlijkegrenzen/wms?)
 
-The viewer will in most cases guess the correct type and show the layers
+The viewer will in most cases guess the correct type and show the layers.
 
 
