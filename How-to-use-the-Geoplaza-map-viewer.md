@@ -26,7 +26,7 @@ Note: at the moment it is not possible to delete a layer, but you can manually r
 Now set the the baselayer, the order and visibility of the layers and zoom into the region you would like as default.
 
 ## Donwload the configuration
-Now you can click save and you can download a json file
+Click save to download the json file with the map view configuration.
 
 ## The configuration file
 You can open the json in a text editor to view or change it:
@@ -34,7 +34,7 @@ You can open the json in a text editor to view or change it:
 {
   "crs": "EPSG:3857",            # you will get this from the chosen base layer
   "title": "Geoplaza",           # This will be shown in the menu bar, change to the name of your map
-  "url": "",                     # The above title is a link, set the url it shoul lead to here
+  "url": "",                     # The above title is a link, set the url it should lead to here or leave empty
   "bbox": [                      # The viewer will zoom to fit this bbox in the browser window
     0.5855405979440327,
     51.523230185291254,
