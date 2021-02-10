@@ -92,7 +92,7 @@ The path is not needed.
 ## Quick view a webservice
 To quickly preview a supported geo web service use `https://geoplaza.vu.nl/projects/viewer/?url=<service url>&type=<service type>`
 
-If you do not set the type, `wms` will be tried
+If you do not set the type `wms` is used.
 
 e.g. [https://geoplaza.vu.nl/projects/viewer/?url=https://geodata.nationaalgeoregister.nl/bestuurlijkegrenzen/wms?](https://geoplaza.vu.nl/projects/viewer/?url=https://geodata.nationaalgeoregister.nl/bestuurlijkegrenzen/wms?)
 
